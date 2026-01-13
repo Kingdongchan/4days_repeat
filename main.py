@@ -1,15 +1,13 @@
-#8
+#9
 
 class Person:
     def __init__ (self, name, age):
         self.name = name
         self.age = age
         
-    def show_name(self):
-        print(self.name)
+    def add_years(self, years):
+        print(self.age + years)
         
 person = Person("김동찬", 22)
 
-person.show_name()
-        
-        
+person.add_years(5)
