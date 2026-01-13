@@ -1,13 +1,15 @@
-#5
+
+#6
 
 class Person:
     def __init__(self, name, age):
         self.name = name
         self.age = age
         
-person =Person("김동찬", 24)
-person.name = "공욱재"
-person.age = 27
+person1 = Person("김동찬",22)
+person2 = Person("공욱재",23)
+person3 = Person("고경명",21)
 
-print(person.name)
-print(person.age)
+print(person1.name)
+print(person2.name)
+print(person3.name)
