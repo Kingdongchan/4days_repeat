@@ -1,15 +1,13 @@
-#7
+#8
 
 class Person:
-    def __init__(self,name,age):
+    def __init__(self, name, age):
         self.name = name
         self.age = age
+    
+    def greet(self):
+        print("안녕하세요")
         
-members = []
-members.append(Person("김동찬",22))
-members.append(Person("정승훈",24))
-members.append(Person("공욱재",27))
+person = Person("김동찬", 22)
 
-
-for member in members:
-    print(member.name, member.age)
+person.greet()
