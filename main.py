@@ -1,12 +1,10 @@
-#23
-
-idx = int(input())
+#24
 
 class Person:
-    def __init__ (self, name, age):
+    def __init__(self, name, age):
         self.name = name
         self.age = age
-
+        
 class PersonManager:
     def __init__(self):
         self.members = []
@@ -15,17 +13,11 @@ class PersonManager:
         person = Person(name, age)
         self.members.append(person)
         
-    def delete(self, idx):
-        self.members.pop(idx)
-        
-    def read_all(self):
-        for idx, member in enumerate(self.members):
-            print(idx, member.name, member.age)
-            
+    def get_count(self):
+        return len(self.members)
+    
 manager = PersonManager()
-manager.add("김동찬", 22)
-manager.add("공욱재", 21)
-manager.add("정승훈", 27)
-manager.delete(idx)
-manager.read_all()
-
+manager.add("김동찬", 27)
+manager.add("공욱재", 22)
+manager.add("정승훈", 21)
+print(manager.get_count())
