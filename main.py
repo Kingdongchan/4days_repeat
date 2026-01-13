@@ -1,13 +1,15 @@
 #8
 
 class Person:
-    def __init__(self, name, age):
+    def __init__ (self, name, age):
         self.name = name
         self.age = age
-    
-    def greet(self):
-        print("안녕하세요")
+        
+    def show_name(self):
+        print(self.name)
         
 person = Person("김동찬", 22)
 
-person.greet()
+person.show_name()
+        
+        
