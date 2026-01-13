@@ -1,10 +1,11 @@
-#3
+#4
 
 class person:
-    def __init__ (self, name, age):
+    def __init__(self, name, age):
         self.name = name
         self.age = age
         
-person = person("김동찬", 27)
+Person = person("김동찬", 22)
 
-print(person)
+print(Person.name)
+print(Person.age)
