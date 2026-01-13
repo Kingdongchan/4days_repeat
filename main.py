@@ -1,14 +1,14 @@
-#10
+#11
 
 class Person:
     def __init__(self, name, age):
         self.name = name
         self.age = age
         
-    def get_info(self):
-        return self.name + " "+str(self.age)
-    
+    def set_age(self, new_age):
+        self.age = new_age
+        
 person = Person("김동찬", 22)
-info = person.get_info()
+person.set_age(30)
 
-print(info)
+print(person.age)
